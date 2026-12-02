@@ -40,3 +40,7 @@ V80: 5 mission demo stages, 100-day sample report, quiz back button, new couple 
 V83: Random past-life result after loading, no personal input, 2 coins.
 
 V84 restores original illustrated footprints journey while preserving five mission demo and past-life game.
+
+V85: Illustrated footprints unlock through current milestone day; future nodes locked; 5 mission milestones unchanged.
+
+V86: Offline partner simulation uses a 2-second wait and random answer. Real cross-device pairing still requires backend/auth/sync.
