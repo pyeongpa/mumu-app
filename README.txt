@@ -30,3 +30,9 @@ V69: Figma 253:77 original test icon; mobile zoom restrictions; cache v69.
 V70: dress room, six costume assets, couple preview, effects, local closet.
 
 V71: 단색 페이지 배경 #FFF0F5 통일. 일러스트 및 카드 유지.
+
+V78: footprints header, quiz navigation, loading animation, result title and footer note updates.
+
+V79: loading screen uses waiting MUMU illustration and animated icon glows.
+
+V80: 5 mission demo stages, 100-day sample report, quiz back button, new couple result CTA, 2-coin past-life mini quiz.
