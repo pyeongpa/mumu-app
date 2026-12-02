@@ -44,3 +44,7 @@ V84 restores original illustrated footprints journey while preserving five missi
 V85: Illustrated footprints unlock through current milestone day; future nodes locked; 5 mission milestones unchanged.
 
 V86: Offline partner simulation uses a 2-second wait and random answer. Real cross-device pairing still requires backend/auth/sync.
+
+V87: Intro skip button always goes directly to home, not test hub.
+
+V88: Answer-contextual extra mission copy (local rules, not AI API), auto scroll to each reveal phase.
