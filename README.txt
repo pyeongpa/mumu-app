@@ -36,3 +36,5 @@ V78: footprints header, quiz navigation, loading animation, result title and foo
 V79: loading screen uses waiting MUMU illustration and animated icon glows.
 
 V80: 5 mission demo stages, 100-day sample report, quiz back button, new couple result CTA, 2-coin past-life mini quiz.
+\nV82: test subtitle removed, real MUMU coin art, past-life name/date/gender form, immediate fictional story result.\n
+V83: Random past-life result after loading, no personal input, 2 coins.
