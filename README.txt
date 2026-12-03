@@ -49,3 +49,6 @@ V85: original art icon layers animated, intro skip home, 5-category mission rota
 
 V89 QA: continuous 5-day footprints scroll, top/bottom jump buttons; compact past-life 2-coin mini-game after retake; original waiting bubble/alert sprites animated; skip goes home; staged result scroll.
 \nV90: isolated localStorage for fresh testing; completed love test returns home after splash; use ?reset=1 for full QA reset.\n
+V91: past-life occupations, 3 chapters, fun scores, copy story, 2 coins per new draw. Optional /api/past-life-story via OPENAI_API_KEY.
+
+V92: connect without linking, simplified home, type card artwork/spacing, mini test card polish. Pair code remains demo-only.\n
