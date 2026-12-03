@@ -48,3 +48,4 @@ V84: random saved partner choice; automatic result scroll; contextual missions a
 V85: original art icon layers animated, intro skip home, 5-category mission rotation, footprint illustrative demos, coin past-life mini-game, scrolling/typography, analysis card.
 
 V89 QA: continuous 5-day footprints scroll, top/bottom jump buttons; compact past-life 2-coin mini-game after retake; original waiting bubble/alert sprites animated; skip goes home; staged result scroll.
+\nV90: isolated localStorage for fresh testing; completed love test returns home after splash; use ?reset=1 for full QA reset.\n
