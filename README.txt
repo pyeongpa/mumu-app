@@ -44,3 +44,5 @@ V82: waiting demo button removed, animated decorative icons, automatic demo prog
 V83: removed invented 3-question mini quiz; test tab immediately displays saved personal and couple results.
 
 V84: random saved partner choice; automatic result scroll; contextual missions and detailed analysis; /api/match-insight AI when OPENAI_API_KEY is configured (otherwise built-in suggestions).
+
+V85: original art icon layers animated, intro skip home, 5-category mission rotation, footprint illustrative demos, coin past-life mini-game, scrolling/typography, analysis card.
