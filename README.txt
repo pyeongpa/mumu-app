@@ -52,3 +52,4 @@ V89 QA: continuous 5-day footprints scroll, top/bottom jump buttons; compact pas
 V91: past-life occupations, 3 chapters, fun scores, copy story, 2 coins per new draw. Optional /api/past-life-story via OPENAI_API_KEY.
 
 V92: connect without linking, simplified home, type card artwork/spacing, mini test card polish. Pair code remains demo-only.\n\nV93: hide unlinked OUR TYPE; restore compact mini-test; make 100-day footprint map touch-scrollable; ribbon only in accessory shop.\n
+V94: auto-migrate old paid past-life results to full story without coin charge; fix role randomization; PNG card save.
