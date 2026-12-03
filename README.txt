@@ -53,3 +53,5 @@ V91: past-life occupations, 3 chapters, fun scores, copy story, 2 coins per new 
 
 V92: connect without linking, simplified home, type card artwork/spacing, mini test card polish. Pair code remains demo-only.\n\nV93: hide unlinked OUR TYPE; restore compact mini-test; make 100-day footprint map touch-scrollable; ribbon only in accessory shop.\n
 V94: auto-migrate old paid past-life results to full story without coin charge; fix role randomization; PNG card save.
+
+V95: Past-life auto-scroll story sequence, manual touch/wheel interruption, pause/resume, reduced-motion support, fonts and card animations.
