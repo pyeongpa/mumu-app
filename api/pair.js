@@ -35,7 +35,18 @@ module.exports=async function(req,res){
    const couple=await current();
    const issued=await db.query("SELECT id,connection_code,expires_at,status,requester_id FROM mumu_connection_requests WHERE creator_id=$1 AND status IN ('waiting','pending') AND expires_at>NOW() ORDER BY created_at DESC LIMIT 1",[user]);
    const requested=await db.query("SELECT status,creator_id FROM mumu_connection_requests WHERE requester_id=$1 AND status IN ('pending','approved','rejected','cancelled') ORDER BY created_at DESC LIMIT 1",[user]);
-   result={connected:!!couple,coupleId:couple?.id||null,code:issued.rows[0]?.connection_code||null,expiresAt:issued.rows[0]?.expires_at||null,pendingApproval:issued.rows[0]?.status==='pending',requesterId:issued.rows[0]?.requester_id||null,requestStatus:requested.rows[0]?.status||null};
+   let myNickname=null,partnerNickname=null;
+   if(couple){const names=await db.query('SELECT id,nickname FROM mumu_users WHERE id=ANY($1::uuid[])',[[couple.user_a_id,couple.user_b_id]]);
+    for(const item of names.rows){if(item.id===user)myNickname=item.nickname;else partnerNickname=item.nickname;}}
+   result={connected:!!couple,coupleId:couple?.id||null,myNickname,partnerNickname,code:issued.rows[0]?.connection_code||null,expiresAt:issued.rows[0]?.expires_at||null,pendingApproval:issued.rows[0]?.status==='pending',requesterId:issued.rows[0]?.requester_id||null,requestStatus:requested.rows[0]?.status||null};
+  }else if(action==='profile'){
+   if(!(await current()))error('커플 연결 후 애칭을 저장할 수 있어요.',409);
+   const nickname=String(body.nickname||'').trim();
+   if(!nickname||[...nickname].length>10)error('애칭은 1~10자로 입력해 주세요.');
+   await db.query('UPDATE mumu_users SET nickname=$1 WHERE id=$2',[nickname,user]);
+   const couple=await current();const other=couple.user_a_id===user?couple.user_b_id:couple.user_a_id;
+   const p=await db.query('SELECT nickname FROM mumu_users WHERE id=$1',[other]);
+   result={saved:true,myNickname:nickname,partnerNickname:p.rows[0]?.nickname||null};
   }else if(action==='create'){
    if(await current())error('이미 커플로 연결되어 있어요.');
    await db.query("UPDATE mumu_connection_requests SET status='cancelled' WHERE creator_id=$1 AND status IN ('waiting','pending')",[user]);
