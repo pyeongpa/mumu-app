@@ -39,6 +39,20 @@ module.exports=async function(req,res){
    if(couple){const names=await db.query('SELECT id,nickname FROM mumu_users WHERE id=ANY($1::uuid[])',[[couple.user_a_id,couple.user_b_id]]);
     for(const item of names.rows){if(item.id===user)myNickname=item.nickname;else partnerNickname=item.nickname;}}
    result={connected:!!couple,coupleId:couple?.id||null,myNickname,partnerNickname,code:issued.rows[0]?.connection_code||null,expiresAt:issued.rows[0]?.expires_at||null,pendingApproval:issued.rows[0]?.status==='pending',requesterId:issued.rows[0]?.requester_id||null,requestStatus:requested.rows[0]?.status||null};
+  }else if(action==='love_save'){
+   const answers=body.answers;
+   if(!Array.isArray(answers)||answers.length!==12||!answers.every(v=>Number.isInteger(v)&&v>=0&&v<=3))error('연애 성향 테스트 응답이 올바르지 않아요.');
+   await db.query(`INSERT INTO mumu_love_results(user_id,answers,updated_at) VALUES($1,$2::jsonb,NOW()) ON CONFLICT(user_id) DO UPDATE SET answers=EXCLUDED.answers,updated_at=NOW()`,[user,JSON.stringify(answers)]);
+   result={saved:true};
+  }else if(action==='love_status'){
+   const couple=await current();
+   if(!couple){result={connected:false,partnerCompleted:false,partnerAnswers:null};}
+   else{
+    const other=couple.user_a_id===user?couple.user_b_id:couple.user_a_id;
+    const r=await db.query('SELECT answers FROM mumu_love_results WHERE user_id=$1',[other]);
+    const answers=r.rows[0]?.answers;
+    result={connected:true,partnerCompleted:Array.isArray(answers)&&answers.length===12,partnerAnswers:Array.isArray(answers)&&answers.length===12?answers:null};
+   }
   }else if(action==='profile'){
    if(!(await current()))error('커플 연결 후 애칭을 저장할 수 있어요.',409);
    const nickname=String(body.nickname||'').trim();
