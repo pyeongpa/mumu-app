@@ -671,6 +671,20 @@ body{display:flex;align-items:center;justify-content:center}
 .custom-mission-card .custom-mission-copy h2{margin:0 0 10px!important;line-height:1.25;}
 .custom-mission-card .custom-mission-copy p{margin:0!important;line-height:1.5;}
 .custom-mission-card .custom-date-field{margin-top:14px;}
+
+/* V174 · MUMU report visual storytelling */
+.m158-report .m158-section-head h2,.m174-heading,.m174-letter-title{font-family:'PDH',var(--hand-font),sans-serif!important;font-weight:400!important;letter-spacing:0!important}
+.m158-report .m158-section-head{margin:30px 0 13px}.m158-report .m158-section-head h2{font-size:25px;line-height:1.3;margin:6px 0 4px}.m158-report .m158-section-head p{line-height:1.5}
+.m174-card{background:#fff;border:1px solid #f7dfe8;border-radius:22px;padding:20px;margin:12px 0;box-shadow:0 6px 22px rgba(198,117,151,.07)}
+.m174-card h3{font-size:14px;font-weight:800;margin:0 0 12px;color:#4a3543}.m174-card p{font-size:12px;line-height:1.65;color:#897783;margin:10px 0 0}
+.m174-ring-wrap{display:flex;align-items:center;gap:16px}.m174-ring{width:128px;height:128px;flex:0 0 128px;position:relative}.m174-ring svg{width:100%;height:100%;transform:rotate(-90deg)}.m174-ring circle{fill:none;stroke-width:10}.m174-ring .track{stroke:#fae5ee}.m174-ring .progress{stroke:#f76086;stroke-linecap:round;stroke-dasharray:0 289;animation:m174-fill 1.4s ease-out forwards}.m174-ring-value{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:28px;color:#e75483}.m174-ring-value small{font-size:10px;color:#ae8999;font-weight:700}.m174-ring-copy{flex:1;min-width:0}.m174-ring-copy strong{font-family:'PDH',sans-serif;font-size:21px;font-weight:400;line-height:1.3;color:#48323e}
+@keyframes m174-fill{from{stroke-dasharray:0 289}to{stroke-dasharray:var(--dash) 289}}
+.m174-types{display:grid;grid-template-columns:1fr 1fr;gap:10px}.m174-type{background:#fff4f8;border-radius:17px;padding:14px 11px;text-align:center;min-width:0}.m174-type:nth-child(2){background:#f3edfc}.m174-type small{font-size:11px;color:#ad7993;display:block}.m174-type:nth-child(2) small{color:#9679b4}.m174-type strong{font-family:'PDH',sans-serif;font-weight:400;font-size:19px;display:block;margin-top:8px;overflow-wrap:anywhere}.m174-type p{font-size:11px;line-height:1.5;margin-top:7px}
+.m174-timeline{position:relative;padding-left:18px;margin:6px 0}.m174-timeline:before{content:'';position:absolute;top:12px;bottom:12px;left:8px;width:2px;background:#f8c7d8}.m174-stop{position:relative;padding:0 0 18px 18px;animation:m174-rise .65s ease both}.m174-stop:last-child{padding-bottom:0}.m174-stop:before{content:'♥';font-size:10px;display:grid;place-items:center;position:absolute;left:-17px;top:4px;width:16px;height:16px;background:#f76086;color:white;border-radius:50%}.m174-stop small{font-size:11px;color:#e65e89;font-weight:800}.m174-stop strong{display:block;margin:4px 0;font-size:14px;color:#46343f}.m174-stop p{margin:2px 0 0;font-size:11px}.m174-stop img{display:block;max-width:100%;max-height:150px;object-fit:contain;border-radius:12px;margin-top:9px}
+.m174-empty{text-align:center;background:#fff7fa;border-radius:15px;padding:15px;font-size:12px;color:#947b88;line-height:1.7}.m174-letter-scene{text-align:center;margin:0 0 13px}.m174-envelope{display:inline-block;border:0;background:transparent;cursor:pointer;font-size:62px;line-height:1;filter:drop-shadow(0 8px 8px #d48ea350);transition:transform .4s ease}.m174-envelope:hover,.m174-envelope:focus-visible{transform:translateY(-6px) rotate(-5deg)}.m174-letter-scene p{font-size:12px;color:#a1778b;margin:3px}.m174-letter-closed{display:none}.m174-letter-closed.is-visible{display:block}.m174-letter-content.is-hidden{display:none}.m174-letter-scene .m174-heading{font-size:23px;color:#d95079}
+@keyframes m174-rise{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:360px){.m174-ring{width:108px;height:108px;flex-basis:108px}.m174-ring-copy strong{font-size:18px}.m174-card{padding:16px}}
+@media(prefers-reduced-motion:reduce){.m174-ring .progress,.m174-stop{animation:none}.m174-ring .progress{stroke-dasharray:var(--dash) 289}}
 </style>
 <style>
 .home-layout .home-question{top:calc(165 * var(--u) + var(--home-shift,0px));}
@@ -1803,7 +1817,7 @@ animation:m115Alert 1.8s ease-in-out infinite!important;transform-origin:center!
 }
 </style>
 <style id="mumu-v158-report">
-.app[data-page="report"],.app[data-page="report"]>.screen{background:#f7eaf3!important}
+.app[data-page="report"],.app[data-page="report"]>.screen{background:#FFF0F5!important}
 .app[data-page="report"]>.screen{height:auto!important;min-height:100dvh!important;max-height:none!important;overflow:visible!important;padding-bottom:30px!important}
 .m158-report{width:100%;max-width:480px;margin:0 auto;color:#342d34;font-family:'Nunito',system-ui,sans-serif;box-sizing:border-box;padding-bottom:25px}
 .m158-report *{box-sizing:border-box}
@@ -1828,10 +1842,10 @@ animation:m115Alert 1.8s ease-in-out infinite!important;transform-origin:center!
 .m158-foot{margin-top:26px}.m158-foot>p{font-size:11px;color:#94868f;line-height:1.7;margin-bottom:20px}.m158-foot .actions{width:100%}
 @media(max-width:350px){.m158-body{padding-left:17px;padding-right:17px}.m158-cover h1{font-size:26px}.m158-cover-stats small{font-size:9px}}
 
-body:has(.app[data-page="report"]),body:has(.app[data-page="report"]) .app,body:has(.app[data-page="report"]) .screen{background:#f7eaf3!important}
+body:has(.app[data-page="report"]),body:has(.app[data-page="report"]) .app,body:has(.app[data-page="report"]) .screen{background:#FFF0F5!important}
 .app[data-page="report"]>.screen{padding-left:0!important;padding-right:0!important;border:0!important;box-shadow:none!important}
 /* V159: consistent typography, transparent mascot presentation and clean data cards */
-.m158-report{font-family:'Nunito',system-ui,sans-serif!important;background:#f7eaf3}
+.m158-report{font-family:'Nunito',system-ui,sans-serif!important;background:#FFF0F5}
 .m158-cover,.m158-hero-mascot,.m158-type-avatars{background:transparent!important;box-shadow:none!important}
 .m158-cover h1,.m158-section-head h2,.m158-type-avatars div,.m158-letter>span{font-family:'PDH','Nunito',sans-serif!important;font-weight:400!important}
 .m158-section-head h2{font-size:26px;line-height:1.3;letter-spacing:0}
@@ -1907,11 +1921,11 @@ body:has(.app[data-page="report"]),body:has(.app[data-page="report"]) .app,body:
 </style>
 <style id="mumu-v172-report-polish">
 /* The report is longer than the viewport. Allow the APP itself to scroll. */
-html:has(.app[data-page="report"]),body:has(.app[data-page="report"]){height:auto!important;min-height:100%!important;overflow:auto!important;background:#f7eaf3!important}
-.app[data-page="report"]{height:100dvh!important;min-height:100dvh!important;max-height:none!important;overflow-x:hidden!important;overflow-y:auto!important;overscroll-behavior-y:contain;background:#f7eaf3!important;-webkit-overflow-scrolling:touch}
-.app[data-page="report"]>.screen{height:auto!important;min-height:100dvh!important;max-height:none!important;overflow:visible!important;padding:0 0 calc(36px + env(safe-area-inset-bottom))!important;background:#f7eaf3!important}
-.app[data-page="report"] .top{background:#f7eaf3!important;position:relative;z-index:2}
-.m158-report{max-width:480px!important;background:#f7eaf3!important;padding-bottom:32px!important}
+html:has(.app[data-page="report"]),body:has(.app[data-page="report"]){height:auto!important;min-height:100%!important;overflow:auto!important;background:#FFF0F5!important}
+.app[data-page="report"]{height:100dvh!important;min-height:100dvh!important;max-height:none!important;overflow-x:hidden!important;overflow-y:auto!important;overscroll-behavior-y:contain;background:#FFF0F5!important;-webkit-overflow-scrolling:touch}
+.app[data-page="report"]>.screen{height:auto!important;min-height:100dvh!important;max-height:none!important;overflow:visible!important;padding:0 0 calc(36px + env(safe-area-inset-bottom))!important;background:#FFF0F5!important}
+.app[data-page="report"] .top{background:#FFF0F5!important;position:relative;z-index:2}
+.m158-report{max-width:480px!important;background:#FFF0F5!important;padding-bottom:32px!important}
 .m158-cover{padding:25px 24px 0!important}
 .m158-kicker{font-family:'PDH',sans-serif!important;letter-spacing:0!important;font-size:13px!important;margin:12px 0 14px!important}
 .m158-cover h1{font-size:clamp(28px,7.5vw,34px)!important;line-height:1.35!important}
@@ -1937,7 +1951,14 @@ html:has(.app[data-page="report"]),body:has(.app[data-page="report"]){height:aut
 @keyframes m172-appear{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){.m158-hero-mascot,.m158-hero-mascot .m158-mascot,.m172-speech,.m158-section-head,.m158-type,.m158-memory,.m158-next,.m158-letter,.m158-empty,.m158-compare{animation:none!important}}
 </style>
-</head><body><main class="app" id="app" aria-live="polite"></main><script>
+<style id="mumu-v173-report-consistency">
+/* Keep the 100-day report within MUMU's established pale-pink palette. */
+.app[data-page="report"] .m158-cover-stats{background:#fff!important;border-color:#f1dce6!important;border-radius:22px!important}
+.app[data-page="report"] .m172-speech{border:1px solid #f1dce6!important;box-shadow:0 8px 24px rgba(209,117,150,.09)!important}
+.app[data-page="report"] .m158-section-head{margin-top:30px!important;margin-bottom:13px!important}
+.app[data-page="report"] .m158-body{padding-top:15px!important}
+.app[data-page="report"] .m158-type,.app[data-page="report"] .m158-next,.app[data-page="report"] .m158-letter,.app[data-page="report"] .m158-memory{border-color:#f1dce6!important}
+</style></head><body><main class="app" id="app" aria-live="polite"></main><script>
 const QUESTIONS=[["좋아하는 사람에게서\n'뭐 해?'라는 연락이 왔다!", "너 기다리고 있었지! 이미 답장 완료.", "심장은 난리 났지만 일단 3분 뒤에 답장.", "뭐라고 해야 대화를 오래 이어갈 수 있지?", "'왜?'라고 보내버렸다. 아, 그게 아닌데."], ["내 카톡은 아직 답장이 없고,\n벌써 두 시간이 지났다.", "무슨 일 있는 건 아니지? 바쁘다고 한마디만 해줘.", "혹시 내가 뭐 잘못 말했나? 카톡 정주행 시작.", "바쁜가 보다! 나도 내 할 일 하면서 기다려야지.", "연락은 없는데 스토리는 올라왔네? 나 지금 조금 슬퍼."], ["내 애인이 다른 사람의\n사진에 하트를 눌렀다.", "자기야, 하트가 그렇게 많아? 나한테 다 줘.", "나 질투 안 해. 근데 그 사람 누구야? 그냥 궁금해서.", "하트 하나쯤이야! 어차피 제일 좋아하는 건 나잖아.", "정신 차려보니 그 사람의 3년 전 게시물까지 보고 있다."], ["'보고 싶어'라는 말,\n사실 나에게는...", "아까 들었는데 또 듣고 싶어. 원래 좋은 건 여러 번 듣는 거야.", "나도 보고 싶은데, 네가 먼저 말해주면 더 좋겠어.", "보고 싶다고? 잠깐만, 나 지금 나갈게.", "보고 싶다고 썼다가 지우고 결국 '뭐 해?'라고 보낸다."], ["내일은 기다리고 기다리던 데이트!\n오늘 밤 나의 모습은?", "맛집, 카페, 이동 동선까지 완벽하게. 우천 시 플랜 B도 있음.", "옷장 앞에서 혼자 패션쇼 중. 내일 예뻐 보이고 싶단 말이야.", "뭐 할지는 만나서 정하자! 너랑 있으면 다 재밌으니까.", "맛있는 거 시켜 먹고 같이 뒹굴거리는 게 최고의 데이트 아냐?"], ["애인과 다투고 침대에 누웠다.\n그런데 잠이 오질 않는다.", "화났어도 뽀뽀는 해줘. 우리 화해하고 자면 안 돼?", "카톡으로 소설 한 편 썼다가 결국 전부 지웠다.", "지금 말하면 서로 상처받을 것 같아. 내일 이야기하자.", "연락 왔으면 좋겠는데 막상 연락 오면 자는 척할 듯."], ["애인이 평소와 다른 목소리로\n'나 오늘 좀 힘들었어'라고 한다.", "많이 힘들었어? 무슨 일이든 다 말해도 돼. 내가 들어줄게.", "누가 우리 애기 힘들게 했어? 일단 상황부터 알려줘.", "별말 없이 좋아하는 간식 사 들고 찾아간다.", "오늘은 푹 쉬어. 이야기하고 싶어지면 언제든 연락해."], ["어느덧 우리가 함께한 지 100일!\n나에게 100일이란?", "한 달 전부터 준비 완료. 편지 쓰다가 내가 먼저 울 수도 있음.", "뭘 줘야 네가 제일 행복할까? 선물 후보만 벌써 27개.", "맛있는 거 먹고 사진 한 장 남기자. 우리답게 보내면 되지!", "벌써 100일이야? 너랑 노느라 시간 가는 줄도 몰랐네."], ["애인이 내 눈을 빤히 보면서\n'너 나 얼마나 좋아해?'라고 묻는다.", "우주만큼! 아니, 우주보다 더 많이!", "어...? 그게... 아니... 갑자기 뇌가 말을 안 듣는다.", "내가 너한테 하는 거 보면 모르겠어? 다 너 좋아해서 하는 건데.", "'한 이만큼?' 장난쳤다가 진심을 말할 타이밍을 놓친다."], ["내가 좋아하는 사람이\n왠지 나한테만 다정한 것 같다.", "잠깐만, 우리 사귀면 어떨지 이미 상상 중.", "착각하면 안 돼. 그런데 아까 그 말은 무슨 의미였을까?", "나도 슬쩍 티 내볼까? 좋아하는 마음을 숨기고 싶진 않아.", "너무 좋은데 들키기 싫어서 갑자기 세상 무심한 사람이 된다."], ["만날 날만 기다렸는데\n갑자기 오늘 못 만날 것 같다고 한다.", "괜찮아! ...라고 했지만 사실 오늘 입을 옷도 골라놨는데.", "무슨 일 있어? 그럼 우리 언제 만날까?", "아쉽지만 오늘은 각자 충전하는 날! 다음에 더 재밌게 놀자.", "어쩔 수 없는 거 아는데, 나만 이렇게 기다렸나 싶어서 슬퍼."], ["사랑에 빠졌을 때의 나를\n한 문장으로 표현한다면?", "네가 사랑한다고 한 한마디로 일주일은 행복하게 살 수 있어.", "질투 안 하는 멋진 애인이 되고 싶었는데, 어쩌다 보니 명탐정.", "좋아하는 티 안 내려고 했는데 상대도 모르는 대참사 발생.", "괜찮다고 했지만 사실 괜찮냐고 한 번 더 물어봐 주길 바랐어."]];
 const QUESTION_TOPICS=["연락", "기다림", "질투", "애정표현", "설렘", "다툼", "위로", "기념일", "마음 표현", "사랑의 시작", "서운함", "사랑할 때의 나"];
 const LOVE_NAMES=["애정먹보 무무", "질투요정 무무", "직진러 무무", "답장바라기 무무", "설렘중독 무무", "겉바속촉 무무", "눈치천재 무무", "너바라기 무무", "버퍼링 무무", "자동문 무무", "계획러 무무", "자유영혼 무무", "로그아웃 무무", "평화주의 무무", "기념일덕후 무무", "이불요정 무무"], LOVE_DESC=["애정 표현을 받고 싶은 타입", "질투를 안 하는 척하는 타입", "좋아하는 마음을 적극적으로 표현하는 타입", "연인의 연락을 기다리는 타입", "연애의 설렘에 푹 빠지는 타입", "무심한 척 다정하게 챙겨주는 타입", "상대의 작은 변화도 알아채는 타입", "연인에게 온전히 몰입하는 타입", "좋아하는 사람 앞에서 뚝딱거리는 타입", "연인에게만 마음을 활짝 여는 타입", "데이트를 꼼꼼하게 계획하는 타입", "즉흥적인 데이트를 즐기는 타입", "갈등이 생기면 잠시 피하고 싶은 타입", "다투더라도 빠르게 화해하고 싶은 타입", "사소한 기념일까지 기억하고 챙기는 타입", "집에서 함께 보내는 시간이 좋은 타입"], LOVE_WEIGHTS=[[[0, 7], [1, 9], [8, 6], [2, 8]], [[3, 0], [8, 6], [9, 15], [6, 3]], [[1, 12], [1, 13], [9, 11], [1, 6]], [[0, 7], [8, 9], [5, 7], [8, 6]], [[10, 14], [14, 4], [11, 4], [15, 5]], [[12, 0], [8, 6], [13, 10], [13, 9]], [[5, 12], [5, 10], [5, 9], [15, 13]], [[14, 10], [14, 5], [15, 11], [7, 11]], [[0, 7], [8, 9], [5, 9], [2, 8]], [[7, 4], [6, 1], [2, 4], [9, 8]], [[13, 1], [10, 12], [15, 11], [7, 0]], [[0, 7], [1, 6], [8, 9], [13, 8]]];
@@ -2377,8 +2398,21 @@ function m158ReportView(){
  const unique=new Set(real.map(m=>Number(m.day))).size;
  const kinds=[['objective','서로의 선택'],['subjective','마음의 대화'],['photo','사진의 순간'],['draw','그림의 기록'],['custom','우리의 약속']];
  const counts=kinds.map(([k,n])=>({key:k,name:n,count:real.filter(m=>m.type===k||m.type==='drawing'&&k==='draw').length}));
+
+ // 객관식 예상 정답률은 실제로 저장된 정답·예상 값이 있는 기록만 사용한다.
+ const objectiveRecords=real.filter(m=>m.type==='objective').map(m=>({guess:m.guess??m.answer?.guess,choice:m.partnerChoice??m.partnerAnswer?.choice??m.partner?.choice})).filter(m=>Number.isInteger(m.guess)&&Number.isInteger(m.choice));
+ const matches=objectiveRecords.filter(m=>m.guess===m.choice).length;
+ const syncPct=objectiveRecords.length?Math.round(matches/objectiveRecords.length*100):null;
+ const storedTypes=state.loveResults||state.loveResult||state.coupleLoveResults||null;
+ const ownType=typeof storedTypes?.mine==='string'?storedTypes.mine:null;
+ const partnerType=typeof storedTypes?.partner==='string'?storedTypes.partner:null;
+ const milestones=[1,21,41,61,81,99].map(d=>real.find(m=>Number(m.day)===d)).filter(Boolean);
+
+ const kindName=m=>m.type==='photo'?'사진의 순간':m.type==='draw'||m.type==='drawing'?'그림으로 남긴 마음':m.type==='subjective'?'마음을 나눈 날':m.type==='custom'?'우리의 데이트 약속':'서로의 선택을 알아본 날';
+ const storyCard=m=>{const pic=(m.type==='photo'||m.type==='draw'||m.type==='drawing')&&(typeof m.image==='string'?m.image:typeof m.answer?.image==='string'?m.answer.image:null);return `<div class="m174-stop"><small>DAY ${String(m.day).padStart(3,'0')}</small><strong>${kindName(m)}</strong><p>우리가 함께 남긴 미션 기록</p>${pic&&/^data:image\/(jpeg|png|webp);base64,/.test(pic)?`<img src="${pic}" alt="DAY ${m.day} 미션 이미지">`:''}</div>`};
  const total=Math.max(1,real.length);
  const recent=[...real].sort((a,b)=>(b.at||0)-(a.at||0)).slice(0,3);
+ const story=milestones.length?milestones:recent;
  const profile=visibleCoupleProfile();
  const names=profile?`${esc(profile.mine)} ♡ ${esc(profile.partner)}`:'우리의 기록';
  const mascot=m158MascotSrc;
@@ -2390,19 +2424,24 @@ function m158ReportView(){
   <div class="m158-body"><div class="m158-mode">${linked?'실제 커플 연결 기록 기준':'연결 없이 사용하기 · 체험 모드'}<span>♡</span></div>
   ${section('01','우리가 사랑하는 방식','처음 LOVE TYPE과 100일의 기록을 함께 살펴봤어')}
   <div class="m158-type"><div class="m158-type-top"><span>OUR LOVE TYPE</span><span>♡</span></div><div class="m158-type-avatars"><span>♡</span><div>${names}</div><span>♡</span></div><p>성향 테스트 결과와 미션 답변을 비교하는 공간이야.</p><div class="m158-type-note">${linked?'두 사람의 실제 테스트 답변을 분석한 결과가 확인되면 이곳에 표시돼. 아직 분석되지 않은 성향은 임의로 표시하지 않아.':'체험 모드에서는 실제 커플의 분석 결과가 아닌 미리보기 구성이 표시돼.'}</div></div>
+  <div class="m174-card"><h3>♡ 우리 마음의 싱크로율</h3>${syncPct!==null?`<div class="m174-ring-wrap"><div class="m174-ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="track" cx="60" cy="60" r="46"/><circle class="progress" cx="60" cy="60" r="46" style="--dash:${(syncPct/100*289).toFixed(1)}"/></svg><div class="m174-ring-value">${syncPct}%<small>SYNC RATE</small></div></div><div class="m174-ring-copy"><strong>우리의 예상이 통했던 순간 ♡</strong><p>실제로 저장된 객관식 답변 ${objectiveRecords.length}개 중 ${matches}개가 일치했어.</p></div></div>`:`<div class="m174-empty">두 사람의 객관식 답변이 모이면<br>서로의 선택을 얼마나 맞혔는지 보여줄게 ♡</div>`}</div>
+  <div class="m174-card"><h3>♡ 우리 둘의 LOVE TYPE</h3><div class="m174-types"><div class="m174-type"><small>MY LOVE TYPE</small><strong>${ownType?esc(ownType):'나의 연애 성향'}</strong><p>${ownType?'테스트에서 확인한 나의 유형':'연애 성향 결과를 기다리는 중'}</p></div><div class="m174-type"><small>YOUR LOVE TYPE</small><strong>${partnerType?esc(partnerType):'너의 연애 성향'}</strong><p>${partnerType?'테스트에서 확인한 상대의 유형':'상대의 실제 결과를 기다리는 중'}</p></div></div><p>테스트에 없는 점수는 임의로 만들지 않아. 실제 유형이 저장되면 이곳에 표시돼.</p></div>
   ${section('02','우리의 공통점 TOP 3','실제 답변에서 발견한 공통점을 정리하는 공간')}
   ${empty(linked?'두 사람의 답변을 비교한 공통점 분석 결과가 아직 없어. 실제 데이터가 준비되면 TOP 3가 표시돼.':'체험 모드 · 공통점 분석 미리보기 영역')}
   ${section('03','서로를 더 알아갈 두 가지','다른 답변은 틀린 답이 아니라 새로운 발견이야')}
   <div class="m158-compare"><div><span>나의 마음</span><p>내가 남긴 실제 답변</p></div><div><span>상대방의 마음</span><p>${linked?'상대방이 직접 남긴 답변만 표시':'체험용 비교 영역'}</p></div></div>${empty(linked?'서로 다른 실제 답변에 대한 분석이 아직 준비되지 않았어.':'체험 모드 · 차이점 분석 미리보기 영역')}
   ${section('04','무무가 고른 특별한 순간','저장된 미션 기록에서 다시 꺼내보고 싶은 장면')}
   ${recent.length?recent.map(m=>`<article class="m158-memory"><span>DAY ${String(m.day).padStart(3,'0')}</span><div><strong>${esc((homeMission(Number(m.day))?.detail||'우리의 미션 기록').replace(/<[^>]+>/g,'').slice(0,60))}</strong><small>${m.type==='photo'?'사진 미션':m.type==='draw'?'그림 미션':m.type==='custom'?'맞춤 미션':m.type==='subjective'?'주관식 미션':'객관식 미션'}</small></div></article>`).join(''):empty('아직 직접 저장한 미션 기록이 없어.')}
+  <div class="m174-card"><h3>♡ 우리의 100일 발자국</h3>${story.length?`<div class="m174-timeline">${story.map(storyCard).join('')}</div>`:`<div class="m174-empty">함께한 미션 기록이 쌓이면<br>우리만의 타임라인이 완성돼 ♡</div>`}</div>
   ${section('05','다음 100일을 위한 데이트','우리의 실제 취향에서 다음 약속을 찾아볼게')}
   <div class="m158-next"><span>♡ NEXT DATE</span><h3>우리의 다음 약속</h3><p>${linked?'두 사람의 취향을 분석한 추천이 아직 준비되지 않았어. 근거 없는 데이트 추천은 표시하지 않아.':'체험 모드에서는 맞춤 미션을 둘러볼 수 있어.'}</p><button type="button" onclick="go('home')">오늘의 미션 보러가기 ›</button></div>
   ${section('06','무무가 두 사람에게 보내는 편지','우리의 기록을 마지막으로 돌아보는 시간')}
-  <div class="m158-letter"><span>Dear. 우리 ♡</span><p>${unique}일의 기록을 남겼어.<br>서로의 마음을 궁금해하고 함께 시간을 쌓아 온 순간들이야.<br><br>앞으로도 서로의 답변을 천천히 읽고, 다른 마음도 소중히 바라봐 줘.</p><small>From. MUMU</small></div>
+  <div class="m174-letter-scene"><div class="m174-heading">무무가 준비한 마지막 선물 ♡</div><button class="m174-envelope" type="button" aria-label="무무의 편지 열기" onclick="m174ToggleLetter()">💌</button><p>편지 봉투를 눌러서 열어봐!</p></div><div id="m174LetterClosed" class="m174-letter-closed is-visible m174-empty">100일 동안 함께한 우리에게<br>무무가 전하고 싶은 말이 있어 ♡</div>
+  <div id="m174LetterContent" class="m158-letter m174-letter-content is-hidden"><span>Dear. 우리 ♡</span><p>${unique}일의 기록을 남겼어.<br>서로의 마음을 궁금해하고 함께 시간을 쌓아 온 순간들이야.<br><br>앞으로도 서로의 답변을 천천히 읽고, 다른 마음도 소중히 바라봐 줘.</p><small>From. MUMU</small></div>
   <div class="m158-foot"><p>※ 실제 저장 기록만 집계했어. AI가 생성하지 않은 공통점·차이점은 분석 결과처럼 표시하지 않아.</p>${btn('우리의 100일 리포트 저장하기','saveReport()')}${btn('100일 기록 전체 보기',"go('footprints')",true)}</div>
   </div></main>`;
 }
+function m174ToggleLetter(){const c=document.getElementById('m174LetterContent');const p=document.getElementById('m174LetterClosed');if(!c||!p)return;c.classList.toggle('is-hidden');p.classList.toggle('is-visible');}
 function m105ReportChart(){const days=state.memories.filter(x=>x.day>=1&&x.day<=100);const kinds=['objective','subjective','photo','draw','custom'];const names=['서로의 선택','마음의 대화','사진의 순간','그림의 기록','우리의 약속'];return `<div class="m105-report-visual r104-reveal"><h3>100일 동안 쌓인 우리의 이야기 ♡</h3><div class="m105-report-stats"><div class="m105-stat"><b>${new Set(days.map(x=>x.day)).size}</b><small>기록된 미션</small></div><div class="m105-stat"><b>${days.filter(x=>!x.demo).length}</b><small>직접 참여</small></div><div class="m105-stat"><b>${days.filter(x=>x.demo).length}</b><small>시연 예시</small></div></div><h3 style="margin-top:22px">우리의 미션 발자국</h3>${kinds.map((k,i)=>{const n=days.filter(x=>x.type===k).length;return `<div class="m105-bar-row"><span>${names[i]}</span><div class="m105-bar"><i style="--bar-width:${Math.min(100,n/20*100)}%"></i></div><b>${n}</b></div>`}).join('')}<p class="m105-report-caption">기록된 미션 유형별 집계 · 시연용 자동 완성 기록 포함</p></div>`;}
 function complete(type){const day=state.day;if(day>=100)return go('home');if(!state.memories.some(m=>m.day===day)){state.memories.push({type,day,at:Date.now(),answer:state.answers.objective??null,draft:state.draft||''});state.shopCoins=shopBalance()+5;}if([1,21,41,61,81].includes(day)){for(let d=day+1;d<Math.min(100,day+20);d++){if(!state.memories.some(m=>m.day===d))state.memories.push({type:m85MissionType(d),day:d,at:Date.now(),demo:true,draft:m105PartnerAnswer(d)});}state.day=day===81?100:day+20;}else state.day=Math.min(101,day+1);state.questionCollapsedDay=null;delete state.selections.objective;delete state.answers.objective;delete state.reaction;state.draft='';save();go('home')}function detailTo(d){state.detailDay=d;go('detail')}function preview100Report(){window.r104Preview=true;state.page='reportLoading';render();document.getElementById('app').scrollTop=0;}function saveReport(){if(!reportUnlocked()){alert('100일 미션을 모두 완료하면 리포트를 보관할 수 있어.');return;}state.report=true;save();go('archive')}function previewPair(){const raw=$("codeInput")?.value||"";if(!/^(?:MUMU\s*-?\s*)?\d{4}$/i.test(raw.trim())){alert("MUMU - 2486 형식으로 연결 코드를 입력해 주세요.");return;}state.enteredPairCode=raw.trim();save();go("coupleProfile")}function setPreviewPartner(v){if(v==="")delete state.previewPartnerType;else {const id=Number(v);if(Number.isInteger(id)&&id>=0&&id<LOVE_NAMES.length)state.previewPartnerType=id;}save();render();}function shareCode(){const code='MUMU - '+(state.pairCode||'2486');if(navigator.share)navigator.share({title:'MUMU 연결 코드',text:code}).catch(()=>{});else if(navigator.clipboard)navigator.clipboard.writeText(code).then(()=>alert('연결 코드가 복사됐어요!')).catch(()=>prompt('연결 코드를 복사해 주세요',code));else prompt('연결 코드를 복사해 주세요',code)}
 function uploadPhotos(files){const a=[...files].slice(0,5);Promise.all(a.map(f=>new Promise(resolve=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=()=>resolve(null);r.readAsDataURL(f)}))).then(out=>{state.photos=out.filter(Boolean);state.m99DatePhotos=[];try{save()}catch(e){alert('사진이 커서 브라우저 저장 공간을 초과했습니다. 작은 사진을 선택해 주세요.')}render()})}
