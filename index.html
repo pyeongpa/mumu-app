@@ -1887,7 +1887,7 @@ function homeMission(d){
  if(d>100)return {title:['우리의 100가지 미션을','모두 완료했어!'],detail:'함께한 100일의 이야기를 리포트로 만나봐!',dest:'reportLoading'};
  const kind=m85MissionType(d),theme=m85Theme(d);
  const chapters={1:['서로의 마음을','얼마나 잘 알고 있을까?'],21:['너의 마음을','조금 더 들려줘 ♡'],41:['우리의 순간을','사진으로 남겨줘 ♡'],61:['서로의 얼굴을','그려볼까? ♡'],81:['우리만의 데이트를','계획해 볼까? ♡'],100:['100번째 미션!','다음 100일을 약속해 ♡']};
- return {title:chapters[d]||[theme[0],{objective:'우리의 선택은?',subjective:'서로의 마음을 알아봐',photo:'사진 한 장으로 남겨줘',draw:'그림으로 그려줘',custom:'우리만의 약속을 정해봐'}[kind]],detail:theme[1],dest:kind};
+ return {title:chapters[d]||[theme[0],{objective:'우리의 선택은?',subjective:'서로의 마음을 알아봐',photo:'사진 한 장으로 남겨줘',draw:'그림으로 그려줘',custom:'우리만의 약속을 정해봐'}[kind]],detail:d===1?'서로의 선택을 예상하고 마음을 알아보는 시간':theme[1],dest:kind};
 }
 function selectDemoDay(d){const strip=document.querySelector('.home-day-scroll');const scroll=strip?.scrollLeft||0;state.day=d;state.questionCollapsedDay=null;save();render();const next=document.querySelector('.home-day-scroll');if(next){next.scrollLeft=scroll;next.querySelector('.is-selected')?.scrollIntoView({block:'nearest',inline:'nearest',behavior:'instant'});}}
 
