@@ -2534,6 +2534,22 @@ new MutationObserver(()=>{if(['connect','code','pairPending'].includes(state.pag
 .m145-love-wait .m145-note{background:#fff;border:1px solid #f5d9e4;border-radius:22px;padding:22px 18px;width:100%;box-sizing:border-box;margin-top:14px}
 .m145-love-wait .m145-note strong{display:block;color:#dc668a;font-size:16px;margin-bottom:9px}
 .m145-love-wait button{width:100%;margin-top:10px}
+
+/* V171: fill the real mobile viewport so the home tab bar reaches the bottom.
+   The old 874px device mockup cap left an empty white band on taller phones. */
+@media (max-width:599px) {
+  html,body { height:100%; min-height:100%; }
+  body { display:block; }
+  .app,.app[data-page="home"],.app[data-page="type"],.app[data-page="footprints"] {
+    height:100dvh!important;
+    min-height:100dvh!important;
+    max-height:none!important;
+    margin:0 auto;
+  }
+  .app[data-page="home"] .home-layout { height:100%;min-height:0; }
+  .app[data-page="home"] .home-main { flex:1 1 0;min-height:0; }
+  .app[data-page="home"] .home-layout>.nav { margin-top:auto;flex-shrink:0; }
+}
 </style>
 <script id="m145-real-couple-love">
 /* Only a confirmed server-linked partner's actual answers can drive compatibility. */
