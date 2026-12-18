@@ -2021,41 +2021,26 @@ html:has(.app[data-page="report"]),body:has(.app[data-page="report"]){height:aut
 .m175-report .m175-ring .m175-progress{stroke-dasharray:0 289!important;transition:stroke-dasharray 1.9s cubic-bezier(.22,1,.36,1)!important}
 .m175-report .m175-ring .m175-progress.m177-ring-play{stroke-dasharray:var(--m175-dash) 289!important}
 @media(prefers-reduced-motion:reduce){.m175-report .m175-reveal{opacity:1!important;transform:none!important;transition:none!important}.m175-report .m175-ring .m175-progress{stroke-dasharray:var(--m175-dash) 289!important;transition:none!important}}
-</style><style id="mumu-v178-unified-tabs">
-/* One bottom-navigation geometry for every main page. Prior versions mixed
-   absolute, fixed, 75px and 72px tab bars, producing different safe-area gaps. */
-:root{--m178-nav-content:60px;--m178-safe-bottom:env(safe-area-inset-bottom,0px);--m178-nav-height:calc(var(--m178-nav-content) + var(--m178-safe-bottom));}
-html:has(#app[data-page="home"]),html:has(#app[data-page="testHub"]),html:has(#app[data-page="footprints"]),html:has(#app[data-page="archive"]),
-body:has(#app[data-page="home"]),body:has(#app[data-page="testHub"]),body:has(#app[data-page="footprints"]),body:has(#app[data-page="archive"]){height:100%!important;min-height:100%!important;max-height:none!important;margin:0!important;padding:0!important;overflow:hidden!important;background:#fff0f5!important;}
-#app:is([data-page="home"],[data-page="testHub"],[data-page="footprints"],[data-page="archive"]){height:100dvh!important;min-height:0!important;max-height:100dvh!important;display:flex!important;flex-direction:column!important;overflow:hidden!important;margin:0 auto!important;background:#fff0f5!important;}
-#app[data-page="home"]>.home-layout,#app[data-page="footprints"]>.map-shell,#app[data-page="footprints"]>.fp-layout{height:auto!important;min-height:0!important;max-height:none!important;flex:1 1 0!important;display:flex!important;flex-direction:column!important;overflow:hidden!important;}
-#app:is([data-page="testHub"],[data-page="archive"])>.screen{height:auto!important;min-height:0!important;max-height:none!important;flex:1 1 0!important;overflow-x:hidden!important;overflow-y:auto!important;overscroll-behavior-y:contain!important;-webkit-overflow-scrolling:touch!important;box-sizing:border-box!important;}
-#app[data-page="testHub"]>.test-hub68{padding-bottom:28px!important;}
-#app[data-page="archive"]>.ar-screen{padding-bottom:28px!important;}
-#app[data-page="footprints"] .map-shell>.map-scroll{height:0!important;min-height:0!important;flex:1 1 0!important;overflow-y:auto!important;}
-#app[data-page="home"] .home-layout>.home-main{min-height:0!important;flex:1 1 0!important;overflow:hidden!important;}
-#app[data-page="home"] .home-layout>.nav,
-#app[data-page="footprints"] .map-shell>.nav,
-#app[data-page="footprints"] .fp-layout>.nav,
-#app[data-page="testHub"]>.nav,
-#app[data-page="archive"]>.nav{
- position:relative!important;inset:auto!important;top:auto!important;bottom:auto!important;left:auto!important;right:auto!important;
- transform:none!important;margin:0!important;flex:0 0 var(--m178-nav-height)!important;
- height:var(--m178-nav-height)!important;min-height:var(--m178-nav-height)!important;max-height:var(--m178-nav-height)!important;
- width:100%!important;padding:0 0 var(--m178-safe-bottom)!important;box-sizing:border-box!important;
- display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:space-around!important;
- background:#fff!important;border-top:1px solid #f1e0e7!important;box-shadow:none!important;z-index:30!important;
+</style><style id="mumu-v180-viewport-navigation">
+/* One app viewport and one shared navigation geometry on all four main pages. */
+:root{--m180-screen:100dvh;--m180-tab-height:64px}
+html,body{margin:0!important;padding:0!important;width:100%!important;height:100%!important;min-height:0!important;overflow:hidden!important;background:#fff!important;overscroll-behavior:none!important}
+#app.app{position:relative!important;height:var(--m180-screen)!important;min-height:0!important;max-height:var(--m180-screen)!important;overflow:hidden!important;margin:0 auto!important;background:#fff0f5!important;box-sizing:border-box!important}
+#app:is([data-page="home"],[data-page="testHub"],[data-page="footprints"],[data-page="archive"]){display:flex!important;flex-direction:column!important;padding:0!important}
+#app[data-page="home"]>.home-layout,#app[data-page="footprints"]>.map-shell,#app[data-page="footprints"]>.fp-layout{position:relative!important;display:flex!important;flex-direction:column!important;flex:1 1 auto!important;height:100%!important;min-height:0!important;max-height:100%!important;overflow:hidden!important;padding:0!important}
+#app[data-page="home"] .home-layout>.home-main{flex:1 1 0!important;min-height:0!important;overflow-y:auto!important;overscroll-behavior:contain!important;padding-bottom:var(--m180-tab-height)!important;box-sizing:border-box!important}
+#app[data-page="footprints"] .map-shell>.map-scroll,#app[data-page="footprints"] .fp-layout>.fp-scroll{flex:1 1 0!important;min-height:0!important;overflow-y:auto!important;padding-bottom:var(--m180-tab-height)!important;box-sizing:border-box!important}
+#app[data-page="testHub"]>.test-hub68,#app[data-page="testHub"]>.screen,#app[data-page="archive"]>.screen{flex:1 1 0!important;min-height:0!important;max-height:none!important;overflow-y:auto!important;overflow-x:hidden!important;padding-bottom:calc(var(--m180-tab-height) + 18px)!important;box-sizing:border-box!important}
+#app[data-page="home"] .home-layout>.nav,#app[data-page="footprints"] .map-shell>.nav,#app[data-page="footprints"] .fp-layout>.nav,#app[data-page="testHub"]>.nav,#app[data-page="archive"]>.nav{
+position:absolute!important;inset:auto 0 0 0!important;left:0!important;right:0!important;top:auto!important;bottom:0!important;transform:none!important;
+height:var(--m180-tab-height)!important;min-height:var(--m180-tab-height)!important;max-height:var(--m180-tab-height)!important;
+width:100%!important;box-sizing:border-box!important;margin:0!important;padding:0!important;flex:none!important;
+display:flex!important;align-items:center!important;justify-content:space-around!important;gap:0!important;
+background:#fff!important;border-top:1px solid #f2e2e9!important;box-shadow:none!important;z-index:100!important;
 }
-#app:is([data-page="home"],[data-page="testHub"],[data-page="footprints"],[data-page="archive"]) .nav>button{
- display:flex!important;align-items:center!important;justify-content:center!important;
- height:var(--m178-nav-content)!important;min-height:0!important;max-height:var(--m178-nav-content)!important;
- flex:1 1 0!important;padding:0!important;margin:0!important;box-sizing:border-box!important;
-}
-#app:is([data-page="home"],[data-page="testHub"],[data-page="footprints"],[data-page="archive"]) .nav>button>svg{width:25px!important;height:25px!important;flex:none!important;}
-/* Prevent old home-only white document gradient from showing under the app. */
-@media(max-width:599px) and (pointer:coarse){
- html:has(#app[data-page="home"]),body:has(#app[data-page="home"]){background:#fff0f5!important;}
-}
+#app:is([data-page="home"],[data-page="testHub"],[data-page="footprints"],[data-page="archive"]) .nav>button{height:100%!important;max-height:none!important;min-height:0!important;flex:1 1 0!important;display:flex!important;align-items:center!important;justify-content:center!important;margin:0!important;padding:0!important;gap:0!important;box-sizing:border-box!important}
+#app:is([data-page="home"],[data-page="testHub"],[data-page="footprints"],[data-page="archive"]) .nav>button>svg{width:25px!important;height:25px!important;flex:none!important}
+@supports (height: 100dvh){:root{--m180-screen:100dvh}}
 </style></head><body><main class="app" id="app" aria-live="polite"></main><script>
 const QUESTIONS=[["좋아하는 사람에게서\n'뭐 해?'라는 연락이 왔다!", "너 기다리고 있었지! 이미 답장 완료.", "심장은 난리 났지만 일단 3분 뒤에 답장.", "뭐라고 해야 대화를 오래 이어갈 수 있지?", "'왜?'라고 보내버렸다. 아, 그게 아닌데."], ["내 카톡은 아직 답장이 없고,\n벌써 두 시간이 지났다.", "무슨 일 있는 건 아니지? 바쁘다고 한마디만 해줘.", "혹시 내가 뭐 잘못 말했나? 카톡 정주행 시작.", "바쁜가 보다! 나도 내 할 일 하면서 기다려야지.", "연락은 없는데 스토리는 올라왔네? 나 지금 조금 슬퍼."], ["내 애인이 다른 사람의\n사진에 하트를 눌렀다.", "자기야, 하트가 그렇게 많아? 나한테 다 줘.", "나 질투 안 해. 근데 그 사람 누구야? 그냥 궁금해서.", "하트 하나쯤이야! 어차피 제일 좋아하는 건 나잖아.", "정신 차려보니 그 사람의 3년 전 게시물까지 보고 있다."], ["'보고 싶어'라는 말,\n사실 나에게는...", "아까 들었는데 또 듣고 싶어. 원래 좋은 건 여러 번 듣는 거야.", "나도 보고 싶은데, 네가 먼저 말해주면 더 좋겠어.", "보고 싶다고? 잠깐만, 나 지금 나갈게.", "보고 싶다고 썼다가 지우고 결국 '뭐 해?'라고 보낸다."], ["내일은 기다리고 기다리던 데이트!\n오늘 밤 나의 모습은?", "맛집, 카페, 이동 동선까지 완벽하게. 우천 시 플랜 B도 있음.", "옷장 앞에서 혼자 패션쇼 중. 내일 예뻐 보이고 싶단 말이야.", "뭐 할지는 만나서 정하자! 너랑 있으면 다 재밌으니까.", "맛있는 거 시켜 먹고 같이 뒹굴거리는 게 최고의 데이트 아냐?"], ["애인과 다투고 침대에 누웠다.\n그런데 잠이 오질 않는다.", "화났어도 뽀뽀는 해줘. 우리 화해하고 자면 안 돼?", "카톡으로 소설 한 편 썼다가 결국 전부 지웠다.", "지금 말하면 서로 상처받을 것 같아. 내일 이야기하자.", "연락 왔으면 좋겠는데 막상 연락 오면 자는 척할 듯."], ["애인이 평소와 다른 목소리로\n'나 오늘 좀 힘들었어'라고 한다.", "많이 힘들었어? 무슨 일이든 다 말해도 돼. 내가 들어줄게.", "누가 우리 애기 힘들게 했어? 일단 상황부터 알려줘.", "별말 없이 좋아하는 간식 사 들고 찾아간다.", "오늘은 푹 쉬어. 이야기하고 싶어지면 언제든 연락해."], ["어느덧 우리가 함께한 지 100일!\n나에게 100일이란?", "한 달 전부터 준비 완료. 편지 쓰다가 내가 먼저 울 수도 있음.", "뭘 줘야 네가 제일 행복할까? 선물 후보만 벌써 27개.", "맛있는 거 먹고 사진 한 장 남기자. 우리답게 보내면 되지!", "벌써 100일이야? 너랑 노느라 시간 가는 줄도 몰랐네."], ["애인이 내 눈을 빤히 보면서\n'너 나 얼마나 좋아해?'라고 묻는다.", "우주만큼! 아니, 우주보다 더 많이!", "어...? 그게... 아니... 갑자기 뇌가 말을 안 듣는다.", "내가 너한테 하는 거 보면 모르겠어? 다 너 좋아해서 하는 건데.", "'한 이만큼?' 장난쳤다가 진심을 말할 타이밍을 놓친다."], ["내가 좋아하는 사람이\n왠지 나한테만 다정한 것 같다.", "잠깐만, 우리 사귀면 어떨지 이미 상상 중.", "착각하면 안 돼. 그런데 아까 그 말은 무슨 의미였을까?", "나도 슬쩍 티 내볼까? 좋아하는 마음을 숨기고 싶진 않아.", "너무 좋은데 들키기 싫어서 갑자기 세상 무심한 사람이 된다."], ["만날 날만 기다렸는데\n갑자기 오늘 못 만날 것 같다고 한다.", "괜찮아! ...라고 했지만 사실 오늘 입을 옷도 골라놨는데.", "무슨 일 있어? 그럼 우리 언제 만날까?", "아쉽지만 오늘은 각자 충전하는 날! 다음에 더 재밌게 놀자.", "어쩔 수 없는 거 아는데, 나만 이렇게 기다렸나 싶어서 슬퍼."], ["사랑에 빠졌을 때의 나를\n한 문장으로 표현한다면?", "네가 사랑한다고 한 한마디로 일주일은 행복하게 살 수 있어.", "질투 안 하는 멋진 애인이 되고 싶었는데, 어쩌다 보니 명탐정.", "좋아하는 티 안 내려고 했는데 상대도 모르는 대참사 발생.", "괜찮다고 했지만 사실 괜찮냐고 한 번 더 물어봐 주길 바랐어."]];
 const QUESTION_TOPICS=["연락", "기다림", "질투", "애정표현", "설렘", "다툼", "위로", "기념일", "마음 표현", "사랑의 시작", "서운함", "사랑할 때의 나"];
@@ -2914,4 +2899,7 @@ function m176Navigate(destination){
   }catch(fallbackError){console.error('[MUMU recovery]',fallbackError);}
  }
 }
-</script></body></html>
+</script><script id="mumu-v180-viewport-sync">(function(){
+function update(){var v=window.visualViewport;var h=window.innerHeight;if(v&&v.height>0){h=Math.min(h,Math.round(v.height+Math.max(0,v.offsetTop||0)));}if(h>0)document.documentElement.style.setProperty('--m180-screen',h+'px');}
+update();window.addEventListener('resize',update,{passive:true});window.addEventListener('orientationchange',update,{passive:true});if(window.visualViewport){window.visualViewport.addEventListener('resize',update,{passive:true});window.visualViewport.addEventListener('scroll',update,{passive:true});}
+})();</script></body></html>
