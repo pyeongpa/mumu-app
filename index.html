@@ -2041,7 +2041,52 @@ background:#fff!important;border-top:1px solid #f2e2e9!important;box-shadow:none
 #app:is([data-page="home"],[data-page="testHub"],[data-page="footprints"],[data-page="archive"]) .nav>button{height:100%!important;max-height:none!important;min-height:0!important;flex:1 1 0!important;display:flex!important;align-items:center!important;justify-content:center!important;margin:0!important;padding:0!important;gap:0!important;box-sizing:border-box!important}
 #app:is([data-page="home"],[data-page="testHub"],[data-page="footprints"],[data-page="archive"]) .nav>button>svg{width:25px!important;height:25px!important;flex:none!important}
 @supports (height: 100dvh){:root{--m180-screen:100dvh}}
-</style></head><body><main class="app" id="app" aria-live="polite"></main><script>
+</style>
+<style id="mumu-v181-report-viewport-fix">
+/* V180's global overflow lock must not prevent the long report from scrolling. */
+#app.app[data-page="report"]{
+  display:block!important; height:100dvh!important;min-height:0!important;max-height:100dvh!important;
+  overflow-x:hidden!important;overflow-y:auto!important;-webkit-overflow-scrolling:touch!important;
+  overscroll-behavior-y:contain!important;touch-action:pan-y!important;background:#FFF0F5!important;
+}
+#app.app[data-page="report"]>.screen{
+  display:block!important;position:relative!important;height:auto!important;min-height:100%!important;
+  max-height:none!important;overflow:visible!important;
+  padding:0 0 calc(48px + env(safe-area-inset-bottom,0px))!important;
+}
+#app.app[data-page="report"] .top{
+  height:auto!important;min-height:44px!important;
+  padding: max(54px, calc(env(safe-area-inset-top,0px) + 18px)) 22px 12px!important;
+  box-sizing:content-box!important;margin-bottom:0!important;
+  display:flex!important;align-items:center!important;
+}
+#app.app[data-page="report"] .m175-report,#app.app[data-page="report"] .m158-report{
+  height:auto!important;max-height:none!important;overflow:visible!important;
+}
+/* The loading screen is viewport-bound, but its back control must clear the iPhone status bar. */
+#app.app[data-page="reportLoading"]{
+  display:block!important;height:100dvh!important;max-height:100dvh!important;
+  overflow:hidden!important;background:#FFF0F5!important;
+}
+#app.app[data-page="reportLoading"]>.screen{
+  height:100%!important;min-height:0!important;max-height:100%!important;
+  overflow:hidden!important;display:flex!important;flex-direction:column!important;
+  padding:max(56px,calc(env(safe-area-inset-top,0px) + 20px)) 24px max(22px,env(safe-area-inset-bottom,0px))!important;
+}
+#app.app[data-page="reportLoading"] .top{
+  height:44px!important;min-height:44px!important;flex:0 0 44px!important;
+  margin:0 0 12px!important;align-items:center!important;
+}
+#app.app[data-page="reportLoading"] .r157-loading{
+  min-height:0!important;flex:1 1 auto!important;overflow:hidden!important;
+  justify-content:space-evenly!important;
+}
+@media(max-height:680px){
+ #app.app[data-page="reportLoading"]>.screen{padding-top:max(48px,calc(env(safe-area-inset-top,0px) + 12px))!important}
+ #app.app[data-page="reportLoading"] .r157-mascot{max-height:23dvh!important}
+}
+</style>
+</head><body><main class="app" id="app" aria-live="polite"></main><script>
 const QUESTIONS=[["좋아하는 사람에게서\n'뭐 해?'라는 연락이 왔다!", "너 기다리고 있었지! 이미 답장 완료.", "심장은 난리 났지만 일단 3분 뒤에 답장.", "뭐라고 해야 대화를 오래 이어갈 수 있지?", "'왜?'라고 보내버렸다. 아, 그게 아닌데."], ["내 카톡은 아직 답장이 없고,\n벌써 두 시간이 지났다.", "무슨 일 있는 건 아니지? 바쁘다고 한마디만 해줘.", "혹시 내가 뭐 잘못 말했나? 카톡 정주행 시작.", "바쁜가 보다! 나도 내 할 일 하면서 기다려야지.", "연락은 없는데 스토리는 올라왔네? 나 지금 조금 슬퍼."], ["내 애인이 다른 사람의\n사진에 하트를 눌렀다.", "자기야, 하트가 그렇게 많아? 나한테 다 줘.", "나 질투 안 해. 근데 그 사람 누구야? 그냥 궁금해서.", "하트 하나쯤이야! 어차피 제일 좋아하는 건 나잖아.", "정신 차려보니 그 사람의 3년 전 게시물까지 보고 있다."], ["'보고 싶어'라는 말,\n사실 나에게는...", "아까 들었는데 또 듣고 싶어. 원래 좋은 건 여러 번 듣는 거야.", "나도 보고 싶은데, 네가 먼저 말해주면 더 좋겠어.", "보고 싶다고? 잠깐만, 나 지금 나갈게.", "보고 싶다고 썼다가 지우고 결국 '뭐 해?'라고 보낸다."], ["내일은 기다리고 기다리던 데이트!\n오늘 밤 나의 모습은?", "맛집, 카페, 이동 동선까지 완벽하게. 우천 시 플랜 B도 있음.", "옷장 앞에서 혼자 패션쇼 중. 내일 예뻐 보이고 싶단 말이야.", "뭐 할지는 만나서 정하자! 너랑 있으면 다 재밌으니까.", "맛있는 거 시켜 먹고 같이 뒹굴거리는 게 최고의 데이트 아냐?"], ["애인과 다투고 침대에 누웠다.\n그런데 잠이 오질 않는다.", "화났어도 뽀뽀는 해줘. 우리 화해하고 자면 안 돼?", "카톡으로 소설 한 편 썼다가 결국 전부 지웠다.", "지금 말하면 서로 상처받을 것 같아. 내일 이야기하자.", "연락 왔으면 좋겠는데 막상 연락 오면 자는 척할 듯."], ["애인이 평소와 다른 목소리로\n'나 오늘 좀 힘들었어'라고 한다.", "많이 힘들었어? 무슨 일이든 다 말해도 돼. 내가 들어줄게.", "누가 우리 애기 힘들게 했어? 일단 상황부터 알려줘.", "별말 없이 좋아하는 간식 사 들고 찾아간다.", "오늘은 푹 쉬어. 이야기하고 싶어지면 언제든 연락해."], ["어느덧 우리가 함께한 지 100일!\n나에게 100일이란?", "한 달 전부터 준비 완료. 편지 쓰다가 내가 먼저 울 수도 있음.", "뭘 줘야 네가 제일 행복할까? 선물 후보만 벌써 27개.", "맛있는 거 먹고 사진 한 장 남기자. 우리답게 보내면 되지!", "벌써 100일이야? 너랑 노느라 시간 가는 줄도 몰랐네."], ["애인이 내 눈을 빤히 보면서\n'너 나 얼마나 좋아해?'라고 묻는다.", "우주만큼! 아니, 우주보다 더 많이!", "어...? 그게... 아니... 갑자기 뇌가 말을 안 듣는다.", "내가 너한테 하는 거 보면 모르겠어? 다 너 좋아해서 하는 건데.", "'한 이만큼?' 장난쳤다가 진심을 말할 타이밍을 놓친다."], ["내가 좋아하는 사람이\n왠지 나한테만 다정한 것 같다.", "잠깐만, 우리 사귀면 어떨지 이미 상상 중.", "착각하면 안 돼. 그런데 아까 그 말은 무슨 의미였을까?", "나도 슬쩍 티 내볼까? 좋아하는 마음을 숨기고 싶진 않아.", "너무 좋은데 들키기 싫어서 갑자기 세상 무심한 사람이 된다."], ["만날 날만 기다렸는데\n갑자기 오늘 못 만날 것 같다고 한다.", "괜찮아! ...라고 했지만 사실 오늘 입을 옷도 골라놨는데.", "무슨 일 있어? 그럼 우리 언제 만날까?", "아쉽지만 오늘은 각자 충전하는 날! 다음에 더 재밌게 놀자.", "어쩔 수 없는 거 아는데, 나만 이렇게 기다렸나 싶어서 슬퍼."], ["사랑에 빠졌을 때의 나를\n한 문장으로 표현한다면?", "네가 사랑한다고 한 한마디로 일주일은 행복하게 살 수 있어.", "질투 안 하는 멋진 애인이 되고 싶었는데, 어쩌다 보니 명탐정.", "좋아하는 티 안 내려고 했는데 상대도 모르는 대참사 발생.", "괜찮다고 했지만 사실 괜찮냐고 한 번 더 물어봐 주길 바랐어."]];
 const QUESTION_TOPICS=["연락", "기다림", "질투", "애정표현", "설렘", "다툼", "위로", "기념일", "마음 표현", "사랑의 시작", "서운함", "사랑할 때의 나"];
 const LOVE_NAMES=["애정먹보 무무", "질투요정 무무", "직진러 무무", "답장바라기 무무", "설렘중독 무무", "겉바속촉 무무", "눈치천재 무무", "너바라기 무무", "버퍼링 무무", "자동문 무무", "계획러 무무", "자유영혼 무무", "로그아웃 무무", "평화주의 무무", "기념일덕후 무무", "이불요정 무무"], LOVE_DESC=["애정 표현을 받고 싶은 타입", "질투를 안 하는 척하는 타입", "좋아하는 마음을 적극적으로 표현하는 타입", "연인의 연락을 기다리는 타입", "연애의 설렘에 푹 빠지는 타입", "무심한 척 다정하게 챙겨주는 타입", "상대의 작은 변화도 알아채는 타입", "연인에게 온전히 몰입하는 타입", "좋아하는 사람 앞에서 뚝딱거리는 타입", "연인에게만 마음을 활짝 여는 타입", "데이트를 꼼꼼하게 계획하는 타입", "즉흥적인 데이트를 즐기는 타입", "갈등이 생기면 잠시 피하고 싶은 타입", "다투더라도 빠르게 화해하고 싶은 타입", "사소한 기념일까지 기억하고 챙기는 타입", "집에서 함께 보내는 시간이 좋은 타입"], LOVE_WEIGHTS=[[[0, 7], [1, 9], [8, 6], [2, 8]], [[3, 0], [8, 6], [9, 15], [6, 3]], [[1, 12], [1, 13], [9, 11], [1, 6]], [[0, 7], [8, 9], [5, 7], [8, 6]], [[10, 14], [14, 4], [11, 4], [15, 5]], [[12, 0], [8, 6], [13, 10], [13, 9]], [[5, 12], [5, 10], [5, 9], [15, 13]], [[14, 10], [14, 5], [15, 11], [7, 11]], [[0, 7], [8, 9], [5, 9], [2, 8]], [[7, 4], [6, 1], [2, 4], [9, 8]], [[13, 1], [10, 12], [15, 11], [7, 0]], [[0, 7], [1, 6], [8, 9], [13, 8]]];
